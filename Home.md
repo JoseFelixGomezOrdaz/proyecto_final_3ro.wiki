@@ -10,8 +10,8 @@ Welcome to the proyecto_final_3ro wiki!
 8. Mision
 9. Vision
 10. Estructura organica
-11. Organigrama
-12. Descripción de funciones
-13. Glosario
-14. Firma de remision
-15. Firma de autorizacion
+11. Organigrama.
+12. Descripción de funciones.
+13. Glosario.
+14. Firmas de revicion.
+15. Firmas de autorizacion.
