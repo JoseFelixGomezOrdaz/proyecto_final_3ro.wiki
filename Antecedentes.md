@@ -1,2 +1,0 @@
-Antecedentes 
-La empresa “tenis da” se encuentra ubicada en la calle N. Bravo en el centro de Tulancingo, lo cual lleva laborando desde hace dos años, fue creada por el Sr. Diego Arturo López Rosas. Para apoyar la economía familiar. La empresa se dedica a la distribución de tenis y gorras para dama y caballero, brindando un buen servicio al cliente y atiende de una forma adecuada y con respeto. 
