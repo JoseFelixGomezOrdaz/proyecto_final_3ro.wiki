@@ -1,0 +1,8 @@
+Introducción 
+En el presente proyecto se diseñó un sistema que efectúe la facilidad de trabajar del cliente, para ello se decidió un lugar y llevarlo a cabo, el equipo se interesó en realizar este proyecto en la empresa tenisda. 
+El siguiente manual de organización es sobre la empresa TenisDa que se encuentra ubicada en la calle N. Bravo en el centro de Tulancingo, lo cual lleva laborando desde hace dos años, fue creada por el Sr. Diego Arturo López Rosas. En la empresa se maneja un reglamento para llevar el control de la empresa, la empresa tiene una misión en la que se describe porque existe la empresa, además de una visión que es hasta dónde quiere llegar la empresa 
+ 
+El negocio está distribuido por varias áreas en primera se encuentra el área del inventario en esta la persona administrativa del negocio lleva a cabo un registro de todos los productos entrantes, salientes y almacenados en cada área signada, enseguida tenemos el área de cobro y pago de los servicios, el área de las gorras se realiza el pedido a diferentes proveedores, así como, también el dueño se encarga de los pedidos. 
+El proyecto   consta en que tengan cada producto del negocio organizado en cada área, que todo lo relacionado con el negocio que entre y salga tengan un inventario, el sistema será capaz de almacenar información de todos los productos al igual que información de los proveedores.  
+El mayor problema que se pudo detectar es la organización, ya que las ventas y compras de productos se toman nota en un cuaderno de manera desordenada.                   
+Se pretende con este sistema que el dueño del negocio tenga facilidad de organización, eficiencia y sobre todo ahorrar tiempo.  
