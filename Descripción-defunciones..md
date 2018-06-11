@@ -1,1 +1,3 @@
-.
+Descripción de funciones. 
+La empresa TenisDa tiene varias áreas en las que organizadas de alguna manera cada una tiene su función. 
+En primera está el área de las ventas en este se encuentran todos los artículos que están en exhibición para la venta, se encuentra también el área de gorras para dama y caballero, el área de caja para el cobro de servicios, el área de la bodega en donde están todos los artículos en existencia.
